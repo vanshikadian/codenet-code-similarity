@@ -48,6 +48,11 @@ DATASET.md                        the dataset: source, license, how to unpack it
 Project_CodeNet_Python800.tar.gz  Python800: 240,000 programs (unpack before running anything)
 memberships.json                  8,000 queries and 226,989 corpus programs left after cleaning
 problem_splits.json               400 development / 200 validation / 200 test problems (seed 881)
+reproduce_results.ipynb           the results in our report, with output
+requirements.txt                  packages for the data cleaning step and the notebook
+requirements-codebert.txt         extra packages for the frozen CodeBERT baseline
+run_pipeline.py, configs/, src/   data cleaning, splits, TF-IDF baselines and frozen CodeBERT
+tests/                            tests for the CodeBERT code
 
 lexstruct/                        our method, its HPCC job scripts and results
   lexstruct/                      normalization, views, TF-IDF, LSSI, fusion, evaluation, transformer training,
@@ -71,6 +76,23 @@ tar -xzf Project_CodeNet_Python800.tar.gz      # creates Project_CodeNet_Python8
 `memberships.json` and `problem_splits.json` fix the evaluation set: the 4,379 programs that Python 3
 cannot read and 632 duplicates are removed, each problem gives 10 queries, and the problems are split by
 seed 881.
+
+**Data cleaning and baselines.** This removes the programs we could not parse and the duplicates, makes
+the splits and runs the TF-IDF baselines. It needs Python 3.12.14. Run it from the top of the repository:
+
+```bash
+mkdir -p src/data
+ln -s "$PWD/Project_CodeNet_Python800" src/data/Project_CodeNet_Python800
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python run_pipeline.py run --config configs/full_benchmark.json
+```
+
+The output is in `artifacts/full_benchmark/`.
+
+**Results notebook.** `reproduce_results.ipynb` shows the results in our report. It reads the files saved
+from our runs, so you do not need to run the whole pipeline first. Open it with Jupyter from the top folder.
 
 **Our method.** See [`lexstruct/README.md`](lexstruct/README.md). On MSU HPCC, from the top of the
 repository:

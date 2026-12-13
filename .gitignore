@@ -18,3 +18,4 @@ lexstruct/slurm/submitted_jobs.txt
 *.faiss
 *.npy
 *.pt
+src/data/Project_CodeNet_Python800
