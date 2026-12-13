@@ -1,0 +1,24 @@
+{
+ "views": {
+  "masked_nm": 0.0,
+  "api_nm": 0.01,
+  "wl_nm": 0.0,
+  "lit": 0.02,
+  "raw": 0.2
+ },
+ "dense": {
+  "lssi": {
+   "weight": 1.0,
+   "path": "/root/claude-science-work/claude-042486f3/.cache/runs/lssi_nm"
+  }
+ },
+ "qe": {
+  "depth": 1000,
+  "m": 20,
+  "alpha": 1.0,
+  "beta": 2.0
+ },
+ "team_hybrid_alpha": 0.8,
+ "selection": "validation MAP (then P@10); QE kept only if it raises exact validation MAP",
+ "unseen_corpus": false
+}

@@ -1,0 +1,7 @@
+view,source,precision@1,precision@5,precision@10,recall@1,recall@5,recall@10,mrr,map
+raw,reproduced (this code),0.7216,0.6567,0.6198,0.0026,0.0117,0.022,0.78,0.2042
+masked,reproduced (this code),0.81,0.7412,0.6952,0.0029,0.0131,0.0246,0.8492,0.2169
+ast,reproduced (this code),0.7308,0.634,0.5744,0.0026,0.0112,0.0204,0.7828,0.1411
+raw,proposal Table 2,0.7216,0.6567,0.6198,0.0026,0.0117,0.022,0.78,0.2042
+masked,proposal Table 2,0.81,0.7412,0.6952,0.0029,0.0131,0.0246,0.8492,0.2169
+ast,proposal Table 2,0.7308,0.634,0.5744,0.0026,0.0112,0.0204,0.7828,0.1411

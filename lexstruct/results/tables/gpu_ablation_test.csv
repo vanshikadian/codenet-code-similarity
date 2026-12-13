@@ -1,0 +1,28 @@
+first,second,comparison,group,metric,difference,ci95_lower,ci95_upper
+unixcoder_frozen,codebert_frozen,"Base model, no training: UniXcoder vs CodeBERT",base,map,0.19069371550000003,0.1706449836875,0.21101884199999998
+unixcoder_frozen,codebert_frozen,"Base model, no training: UniXcoder vs CodeBERT",base,precision@1,0.2255,0.20248750000000001,0.2495125
+unixcoder_frozen,codebert_frozen,"Base model, no training: UniXcoder vs CodeBERT",base,mrr,0.205792621,0.186585674175,0.22539448035
+unixcoder_plain,codebert_supcon,"Base model, plain fine-tuning: UniXcoder vs CodeBERT",base,map,0.061959708999999995,0.0517580973625,0.07331461075000001
+unixcoder_plain,codebert_supcon,"Base model, plain fine-tuning: UniXcoder vs CodeBERT",base,precision@1,0.02,0.013,0.029
+unixcoder_plain,codebert_supcon,"Base model, plain fine-tuning: UniXcoder vs CodeBERT",base,mrr,0.0165146145,0.011081435,0.0236961312125
+codebert_struct,codebert_supcon,Our recipe on CodeBERT,recipe,map,0.0327658715,0.025982259562500002,0.04114887055
+codebert_struct,codebert_supcon,Our recipe on CodeBERT,recipe,precision@1,0.0125,0.0075,0.019
+codebert_struct,codebert_supcon,Our recipe on CodeBERT,recipe,mrr,0.011380960999999998,0.007150165962500001,0.016841540487499997
+unixcoder_struct,unixcoder_plain,"Our recipe on UniXcoder, seed 881",recipe,map,0.021051379500000002,0.015299415537500001,0.026861581187500004
+unixcoder_struct,unixcoder_plain,"Our recipe on UniXcoder, seed 881",recipe,precision@1,0.0035,-0.001,0.0085
+unixcoder_struct,unixcoder_plain,"Our recipe on UniXcoder, seed 881",recipe,mrr,0.0031954619999999996,0.00016116086249999981,0.00665526275
+unixcoder_struct_s882,unixcoder_plain_s882,"Our recipe on UniXcoder, seed 882",recipe,map,0.019117964,0.013809355550000001,0.024839044925
+unixcoder_struct_s882,unixcoder_plain_s882,"Our recipe on UniXcoder, seed 882",recipe,precision@1,0.0055,0.0015,0.0105
+unixcoder_struct_s882,unixcoder_plain_s882,"Our recipe on UniXcoder, seed 882",recipe,mrr,0.0038290525,0.0005562619249999999,0.00753285865
+unixcoder_norm,unixcoder_plain,Normalized code only (UniXcoder),part,map,0.014583878999999998,0.0106809038625,0.019041936525
+unixcoder_norm,unixcoder_plain,Normalized code only (UniXcoder),part,precision@1,0.0025,-0.001,0.0065
+unixcoder_norm,unixcoder_plain,Normalized code only (UniXcoder),part,mrr,0.0021336525000000004,-0.0003392007499999999,0.0049729021875
+unixcoder_hard,unixcoder_plain,Hard batches only (UniXcoder),part,map,0.005935394499999999,0.002066973349999999,0.010312211624999998
+unixcoder_hard,unixcoder_plain,Hard batches only (UniXcoder),part,precision@1,-0.002,-0.0065,0.002
+unixcoder_hard,unixcoder_plain,Hard batches only (UniXcoder),part,mrr,-0.0012567614999999999,-0.0036653909,0.0009775223874999997
+unixcoder_plain_s882,unixcoder_plain,"Seed only, plain recipe (882 vs 881)",seed,map,0.000552657500000001,-0.002352523062499998,0.003223293474999999
+unixcoder_plain_s882,unixcoder_plain,"Seed only, plain recipe (882 vs 881)",seed,precision@1,-0.002,-0.0050125,0.001
+unixcoder_plain_s882,unixcoder_plain,"Seed only, plain recipe (882 vs 881)",seed,mrr,-0.001076595,-0.0031318915375,0.0006160483874999999
+unixcoder_struct_s882,unixcoder_struct,"Seed only, our recipe (882 vs 881)",seed,map,-0.0013807579999999986,-0.0039661702,0.0010478074250000002
+unixcoder_struct_s882,unixcoder_struct,"Seed only, our recipe (882 vs 881)",seed,precision@1,0.0,-0.0035,0.0035
+unixcoder_struct_s882,unixcoder_struct,"Seed only, our recipe (882 vs 881)",seed,mrr,-0.0004430044999999999,-0.0026100237500000004,0.0016879426749999993

@@ -1,0 +1,122 @@
+{
+ "selected_epoch": 8,
+ "validation": {
+  "precision@1": 0.966,
+  "precision@5": 0.9529000000000001,
+  "precision@10": 0.9409,
+  "recall@1": 0.0034112134745805838,
+  "recall@5": 0.016816511440302977,
+  "recall@10": 0.03320986883225967,
+  "mrr": 0.9770388536920432,
+  "map": 0.6927775439016178
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 1.9052323310271553,
+   "seconds": 30.3
+  },
+  {
+   "epoch": 2,
+   "loss": 1.3605248565259187,
+   "seconds": 30.4
+  },
+  {
+   "epoch": 3,
+   "loss": 1.2547811352688334,
+   "seconds": 29.8
+  },
+  {
+   "epoch": 4,
+   "loss": 1.2034013229867686,
+   "seconds": 31.3,
+   "val_precision@1": 0.9655,
+   "val_precision@5": 0.951,
+   "val_precision@10": 0.9396,
+   "val_recall@1": 0.0034099996510284576,
+   "val_recall@5": 0.01678588143226076,
+   "val_recall@10": 0.03316781985892224,
+   "val_mrr": 0.9772486075208774,
+   "val_map": 0.6927539122316703
+  },
+  {
+   "epoch": 5,
+   "loss": 1.1755091252534287,
+   "seconds": 27.2
+  },
+  {
+   "epoch": 6,
+   "loss": 1.15823996015217,
+   "seconds": 28.5
+  },
+  {
+   "epoch": 7,
+   "loss": 1.1483367406803628,
+   "seconds": 29.5
+  },
+  {
+   "epoch": 8,
+   "loss": 1.1402739903201227,
+   "seconds": 30.4,
+   "val_precision@1": 0.966,
+   "val_precision@5": 0.9529000000000001,
+   "val_precision@10": 0.9409,
+   "val_recall@1": 0.0034112134745805838,
+   "val_recall@5": 0.016816511440302977,
+   "val_recall@10": 0.03320986883225967,
+   "val_mrr": 0.9770388536920432,
+   "val_map": 0.6927775439016178
+  },
+  {
+   "epoch": 9,
+   "loss": 1.1346744158993596,
+   "seconds": 29.0
+  },
+  {
+   "epoch": 10,
+   "loss": 1.1310928495033927,
+   "seconds": 28.7
+  },
+  {
+   "epoch": 11,
+   "loss": 1.127800734665083,
+   "seconds": 30.3
+  },
+  {
+   "epoch": 12,
+   "loss": 1.1247983673344488,
+   "seconds": 30.6,
+   "val_precision@1": 0.965,
+   "val_precision@5": 0.9549000000000001,
+   "val_precision@10": 0.94155,
+   "val_recall@1": 0.003407142778985743,
+   "val_recall@5": 0.016851758649303585,
+   "val_recall@10": 0.03322326985321944,
+   "val_mrr": 0.9768935786049826,
+   "val_map": 0.691429822894953
+  }
+ ],
+ "config": {
+  "tfidf": "/root/claude-science-work/claude-042486f3/.cache/tfidf",
+  "memberships": "/root/claude-science-work/claude-042486f3/.cache/doc_2.json",
+  "splits": "/root/claude-science-work/claude-042486f3/.cache/problem_splits_regenerated.json",
+  "views": {
+   "masked_nm": 1.0,
+   "wl_nm": 0.5,
+   "lit": 0.5
+  },
+  "out": "/root/claude-science-work/claude-042486f3/.cache/runs/lssi_nm",
+  "buckets": 524288,
+  "dim": 128,
+  "epochs": 12,
+  "eval_every": 4,
+  "batch_problems": 128,
+  "per_problem": 4,
+  "lr": 0.003,
+  "temperature": 0.05,
+  "threads": 1,
+  "seed": 881,
+  "report_test": false,
+  "permute_labels": false
+ }
+}

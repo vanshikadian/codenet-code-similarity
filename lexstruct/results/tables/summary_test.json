@@ -1,0 +1,112 @@
+{
+ "split": "test",
+ "unseen_corpus": false,
+ "queries": 2000,
+ "gallery": 226989,
+ "selected": {
+  "views": {
+   "masked_nm": 0.0,
+   "api_nm": 0.01,
+   "wl_nm": 0.0,
+   "lit": 0.02,
+   "raw": 0.2
+  },
+  "dense": {
+   "lssi": {
+    "weight": 1.0,
+    "path": "/root/claude-science-work/claude-042486f3/.cache/runs/lssi_nm"
+   }
+  },
+  "qe": {
+   "depth": 1000,
+   "m": 20,
+   "alpha": 1.0,
+   "beta": 2.0
+  },
+  "team_hybrid_alpha": 0.8,
+  "selection": "validation MAP (then P@10); QE kept only if it raises exact validation MAP",
+  "unseen_corpus": false
+ },
+ "methods": {
+  "tfidf_raw": {
+   "precision@1": 0.752,
+   "precision@5": 0.6872999999999999,
+   "precision@10": 0.6504500000000001,
+   "recall@1": 0.0027005862480876555,
+   "recall@5": 0.01231161034333686,
+   "recall@10": 0.023304821134785377,
+   "mrr": 0.8032219334348463,
+   "map": 0.21195369374647055
+  },
+  "tfidf_masked": {
+   "precision@1": 0.826,
+   "precision@5": 0.7582,
+   "precision@10": 0.7152000000000001,
+   "recall@1": 0.002957048411183026,
+   "recall@5": 0.01356702996179347,
+   "recall@10": 0.025584658092905832,
+   "mrr": 0.8624196305080887,
+   "map": 0.22152332658560464
+  },
+  "tfidf_ast": {
+   "precision@1": 0.757,
+   "precision@5": 0.6507000000000001,
+   "precision@10": 0.5911500000000001,
+   "recall@1": 0.002708808146223464,
+   "recall@5": 0.011640092468018823,
+   "recall@10": 0.02116433148778507,
+   "mrr": 0.8039465784081178,
+   "map": 0.14885857375302772
+  },
+  "team_hybrid_masked_ast": {
+   "precision@1": 0.825,
+   "precision@5": 0.7602000000000001,
+   "precision@10": 0.7191000000000001,
+   "recall@1": 0.0029569438114899183,
+   "recall@5": 0.013607851610215807,
+   "recall@10": 0.02573825664129575,
+   "mrr": 0.8612923506233621,
+   "map": 0.22964494063185747
+  },
+  "dense_lssi": {
+   "precision@1": 0.9765,
+   "precision@5": 0.9656,
+   "precision@10": 0.9582,
+   "recall@1": 0.00349324949374284,
+   "recall@5": 0.01726866610592678,
+   "recall@10": 0.034269410329892794,
+   "mrr": 0.981105106380499,
+   "map": 0.7214230029974217
+  },
+  "lexstruct_sparse_fusion": {
+   "precision@1": 0.7885,
+   "precision@5": 0.7387999999999999,
+   "precision@10": 0.7064,
+   "recall@1": 0.002828734003765688,
+   "recall@5": 0.0132195045488782,
+   "recall@10": 0.025272372115471026,
+   "mrr": 0.8351906185454573,
+   "map": 0.286588372690852
+  },
+  "lexstruct_fusion": {
+   "precision@1": 0.971,
+   "precision@5": 0.9612,
+   "precision@10": 0.9542999999999999,
+   "recall@1": 0.003473269958864975,
+   "recall@5": 0.017183411872277267,
+   "recall@10": 0.034121883145465264,
+   "mrr": 0.9789325349737719,
+   "map": 0.7323807467285587
+  },
+  "lexstruct_fusion_qe": {
+   "precision@1": 0.959,
+   "precision@5": 0.9555999999999999,
+   "precision@10": 0.95255,
+   "recall@1": 0.003429657020023593,
+   "recall@5": 0.017085486910566102,
+   "recall@10": 0.03405891875258645,
+   "mrr": 0.9648189188416545,
+   "map": 0.7734761582558463
+  }
+ }
+}

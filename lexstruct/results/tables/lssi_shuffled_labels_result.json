@@ -1,0 +1,71 @@
+{
+ "selected_epoch": 5,
+ "validation": {
+  "precision@1": 0.814,
+  "precision@5": 0.7353,
+  "precision@10": 0.6821499999999999,
+  "recall@1": 0.0028791831145810977,
+  "recall@5": 0.013001297454716803,
+  "recall@10": 0.02412366402725749,
+  "mrr": 0.8525787872767898,
+  "map": 0.18906877358264415
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 6.306763211540554,
+   "seconds": 28.0
+  },
+  {
+   "epoch": 2,
+   "loss": 6.240692348065584,
+   "seconds": 26.7
+  },
+  {
+   "epoch": 3,
+   "loss": 6.2386383595673935,
+   "seconds": 28.3
+  },
+  {
+   "epoch": 4,
+   "loss": 6.237668172172878,
+   "seconds": 28.2
+  },
+  {
+   "epoch": 5,
+   "loss": 6.236607099616009,
+   "seconds": 34.3,
+   "val_precision@1": 0.814,
+   "val_precision@5": 0.7353,
+   "val_precision@10": 0.6821499999999999,
+   "val_recall@1": 0.0028791831145810977,
+   "val_recall@5": 0.013001297454716803,
+   "val_recall@10": 0.02412366402725749,
+   "val_mrr": 0.8525787872767898,
+   "val_map": 0.18906877358264415
+  }
+ ],
+ "config": {
+  "tfidf": "/root/claude-science-work/claude-042486f3/.cache/tfidf",
+  "memberships": "/root/claude-science-work/claude-042486f3/.cache/doc_2.json",
+  "splits": "/root/claude-science-work/claude-042486f3/.cache/problem_splits_regenerated.json",
+  "views": {
+   "masked_pr": 1.0,
+   "wl_pr": 0.5,
+   "lit": 0.5
+  },
+  "out": "/root/claude-science-work/claude-042486f3/.cache/runs/linear_ssi_permuted",
+  "buckets": 524288,
+  "dim": 128,
+  "epochs": 5,
+  "eval_every": 5,
+  "batch_problems": 128,
+  "per_problem": 4,
+  "lr": 0.003,
+  "temperature": 0.05,
+  "threads": 1,
+  "seed": 881,
+  "report_test": false,
+  "permute_labels": true
+ }
+}

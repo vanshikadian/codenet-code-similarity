@@ -1,0 +1,24 @@
+# Theme of the website. Streamlit reads this file when it is started from this folder.
+[theme]
+base = "light"
+primaryColor = "#1F4E8C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F7"
+textColor = "#1E2329"
+linkColor = "#1F4E8C"
+borderColor = "#D7DBE0"
+showWidgetBorder = true
+baseRadius = "0.35rem"
+font = "sans-serif"
+codeFont = "monospace"
+codeBackgroundColor = "#F6F8FA"
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+runOnSave = false
+maxUploadSize = 1

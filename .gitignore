@@ -1,10 +1,20 @@
+# Python
 __pycache__/
 *.pyc
 .venv/
 .ipynb_checkpoints/
 .DS_Store
+
+# data unpacked or downloaded locally (the repository keeps Project_CodeNet_Python800.tar.gz)
+Project_CodeNet_Python800/
+codenet_parquet/
 data/raw/
+
+# outputs of the pipeline and of the HPCC jobs
 artifacts/
+hf_cache/
+lexstruct/slurm/submitted_jobs.txt
+*.out
 *.faiss
 *.npy
 *.pt
